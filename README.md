@@ -22,7 +22,7 @@ Enseño a usar **Claude** y otras herramientas de inteligencia artificial para i
 
 ## 🧩 Proyectos
 
-- **[skills-tesis-claude](https://github.com/dann7studio/skills-tesis-claude)**: skills de Claude en español para redactar, revisar y defender tesis (marco teórico, metodología, resultados, referencias, normas APA 7 y Vancouver).
+- **[skills-tesis-claude](https://github.com/dann7studio/skills-tesis-claude)**: skills de Claude en español para redactar, revisar y defender tesis (marco teórico, metodología, resultados, referencias, normas APA 7, Vancouver, ICONTEC y UPEL).
 
 ## 🛠️ Herramientas con las que trabajo
 
